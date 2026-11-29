@@ -2,6 +2,36 @@
 
 Física — 2.º de Bachillerato.
 
+## Materiales disponibles
+
+<div class="grid cards physics-resources" markdown>
+
+-   **📘 Tema completo**
+
+    ---
+
+    Apuntes de teoría de campo eléctrico.
+
+    [Descargar teoría](materiales/Teor%C3%ADa%20Campo%20electrico.pdf){ .md-button .md-button--primary }
+
+-   **✏️ Colección de problemas**
+
+    ---
+
+    Problemas de campo eléctrico para practicar los contenidos de la unidad.
+
+    [Descargar problemas](materiales/Problemas%20Campo%20El%C3%A9ctrico.pdf){ .md-button }
+
+-   **📎 Anexo — Teorema de Gauss**
+
+    ---
+
+    Material de ampliación de la parte dedicada al teorema de Gauss.
+
+    [Descargar anexo de Gauss](materiales/anexo_gauss.pdf){ .md-button }
+
+</div>
+
 ## Vídeo explicativo
 
 <div class="grid cards wave-videos" markdown>
