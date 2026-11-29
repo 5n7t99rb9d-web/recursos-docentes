@@ -34,7 +34,7 @@ Materiales de apoyo para la asignatura de Física de 2.º de Bachillerato, organ
 
     ---
 
-    Vídeo explicativo sobre el campo eléctrico.
+    Teoría, colección de problemas, anexo de ampliación del teorema de Gauss y vídeo explicativo sobre el campo eléctrico.
 
     [Acceder a Campo eléctrico](campo-electrico.md){ .md-button }
 
