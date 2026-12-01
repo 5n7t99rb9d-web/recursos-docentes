@@ -14,6 +14,14 @@ Materiales de apoyo para la asignatura de Física de 2.º de Bachillerato, organ
 
     [Acceder a Exámenes](examenes.md){ .md-button .md-button--primary }
 
+-   **🎓 Recursos PAU**
+
+    ---
+
+    Generador de exámenes de práctica y orientaciones para la PAU de Física de la Comunitat Valenciana.
+
+    [Acceder a Recursos PAU](pau.md){ .md-button }
+
 </div>
 
 ## Unidades disponibles
