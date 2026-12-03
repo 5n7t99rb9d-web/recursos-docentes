@@ -44,6 +44,14 @@ Física — 2.º de Bachillerato.
 
     [Ver en YouTube](https://www.youtube.com/watch?v=EuihZcdTlqs){ .md-button }
 
+-   **🎬 Teorema de Gauss**
+
+    ---
+
+    <iframe src="https://www.youtube-nocookie.com/embed/Mm0Id4yWgOc" title="Teorema de Gauss" width="560" height="315" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    [Ver en YouTube](https://www.youtube.com/watch?v=Mm0Id4yWgOc){ .md-button }
+
 </div>
 
 [Volver a Física](index.md)
