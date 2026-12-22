@@ -32,6 +32,10 @@ Física — 2.º de Bachillerato.
 
 </div>
 
+## Exámenes
+
+[Primer parcial del segundo trimestre — Óptica y campo eléctrico](materiales/examenes/2026-2027/parcial-03-optica-campo-electrico.pdf){ .md-button }
+
 ## Vídeo explicativo
 
 <div class="grid cards wave-videos" markdown>
