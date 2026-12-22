@@ -6,6 +6,14 @@ Pruebas de Física de 2.º de Bachillerato. Los contenidos indicados corresponde
 
 <div class="grid cards physics-resources" markdown>
 
+-   **📝 Primer parcial del segundo trimestre — Óptica y campo eléctrico**
+
+    ---
+
+    Curso 2026–2027. Duración: 45 minutos. Puntuación máxima: 5 puntos.
+
+    [Descargar examen](materiales/examenes/2026-2027/parcial-03-optica-campo-electrico.pdf){ .md-button }
+
 -   **📝 Primer parcial — Gravitación**
 
     ---

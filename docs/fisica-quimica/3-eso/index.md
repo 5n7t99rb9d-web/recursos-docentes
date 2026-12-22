@@ -14,6 +14,14 @@ Materiales de apoyo para Física y Química de 3.º de Educación Secundaria Obl
 
     [Descargar parcial 1](materiales/examenes/2026-2027/parcial-01-modelo-atomico-tabla-y-mol.pdf){ .md-button .md-button--primary }
 
+-   **📝 Parcial 2 — Mezclas y disoluciones**
+
+    ---
+
+    Prueba de la primera evaluación del curso 2026–2027.
+
+    [Descargar parcial 2](materiales/examenes/2026-2027/parcial-02-mezclas-y-disoluciones.pdf){ .md-button }
+
 </div>
 
 [Volver a Física y Química](../index.md)
